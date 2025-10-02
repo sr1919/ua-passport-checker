@@ -1,0 +1,1 @@
+create python script that goes to web site https://passport.mfa.gov.ua/  input session id: 1392489 and get the response and print the status of the document to the command line
